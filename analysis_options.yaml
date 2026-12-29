@@ -1,0 +1,8 @@
+analyzer:
+  errors:
+    # Yeni Flutter sürümleri package:flutter/material.dart için uyarı veriyor.
+    # Kütüphane çalışmaya devam ettiği için uyarı kapatıldı.
+    deprecated_member_use: ignore
+  exclude:
+    - build/**
+    - android/**
